@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-4">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="/">Home</a></li>
+            <li class="breadcrumb-item active">Human Capital</li>
+        </ol>
+    </nav>
+    
+    <div class="row">
+        <div class="col-md-8">
+            <h1>Human Capital Pillar</h1>
+            <p class="lead">Evaluating the availability of skilled workforce, education systems, training programs, and inclusive participation opportunities in the green economy.</p>
+        </div>
+        <div class="col-md-4 text-end">
+            <div class="card bg-light">
+                <div class="card-body text-center">
+                    <h6>Weight in Overall Score</h6>
+                    <div class="progress mb-2">
+                        <div class="progress-bar bg-success" style="width: 20%">20%</div>
+                    </div>
+                    <small>Critical foundation for green transition</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-4">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0"><i class="fas fa-users me-2"></i>About This Pillar</h5>
+                </div>
+                <div class="card-body">
+                    <p>The Human Capital pillar assesses the education, skills, training, and workforce development systems that enable countries to build the human resources needed for green economic transformation.</p>
+                    
+                    <p>This includes evaluating both the current capacity and the potential for developing green skills, promoting inclusive participation, and building the innovation ecosystems necessary for sustainable development.</p>
+                    
+                    <div class="alert alert-info mt-3">
+                        <i class="fas fa-info-circle me-2"></i>
+                        <strong>Note:</strong> Human capital development is essential for ensuring that green growth benefits are widely shared and sustainable over the long term.
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mt-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0"><i class="fas fa-list-check me-2"></i>Key Indicators & Metrics</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>Education & Training</h6>
+                            <ul class="indicator-list">
+                                <li>Green skills in formal education</li>
+                                <li>Vocational training programs</li>
+                                <li>University programs in sustainability</li>
+                                <li>Technical skills development</li>
+                                <li>Lifelong learning opportunities</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>Workforce Development</h6>
+                            <ul class="indicator-list">
+                                <li>Green job creation and opportunities</li>
+                                <li>Workforce retraining programs</li>
+                                <li>Skills gap analysis</li>
+                                <li>Labor market information systems</li>
+                                <li>Employment transition support</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card mb-4">
+                <div class="card-header bg-warning text-dark">
+                    <h6 class="mb-0"><i class="fas fa-trophy me-2"></i>Top Performing Countries</h6>
+                </div>
+                <div class="card-body">
+                    <ol class="ps-3">
+                        <li class="mb-2">
+                            <strong>South Africa</strong> - 75%
+                            <div class="progress mt-1" style="height: 8px;">
+                                <div class="progress-bar bg-success" style="width: 75%"></div>
+                            </div>
+                        </li>
+                        <li class="mb-2">
+                            <strong>Kenya</strong> - 65%
+                            <div class="progress mt-1" style="height: 8px;">
+                                <div class="progress-bar bg-success" style="width: 65%"></div>
+                            </div>
+                        </li>
+                        <li class="mb-2">
+                            <strong>Nigeria</strong> - 55%
+                            <div class="progress mt-1" style="height: 8px;">
+                                <div class="progress-bar bg-warning" style="width: 55%"></div>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-body text-center">
+                    <h6>Related Resources</h6>
+                    <div class="d-grid gap-2">
+                        <a href="/calculations" class="btn btn-outline-primary btn-sm">
+                            <i class="fas fa-calculator me-1"></i> Methodology Details
+                        </a>
+                        <a href="/dashboard" class="btn btn-outline-info btn-sm">
+                            <i class="fas fa-chart-bar me-1"></i> View Full Dashboard
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

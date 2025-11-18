@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-4">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="/">Home</a></li>
+            <li class="breadcrumb-item active">Finance Ecosystem</li>
+        </ol>
+    </nav>
+    
+    <div class="row">
+        <div class="col-md-8">
+            <h1>Finance Ecosystem Pillar</h1>
+            <p class="lead">Evaluating the availability, accessibility, and effectiveness of financial instruments, markets, and institutions that support green investments across African nations.</p>
+        </div>
+        <div class="col-md-4 text-end">
+            <div class="card bg-light">
+                <div class="card-body text-center">
+                    <h6>Weight in Overall Score</h6>
+                    <div class="progress mb-2">
+                        <div class="progress-bar bg-success" style="width: 25%">25%</div>
+                    </div>
+                    <small>Quarter of the total AGOI score</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-4">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0"><i class="fas fa-chart-line me-2"></i>About This Pillar</h5>
+                </div>
+                <div class="card-body">
+                    <p>The Finance Ecosystem pillar examines the maturity, depth, and accessibility of financial systems that enable and accelerate green investments. This includes both public and private financial flows dedicated to sustainable development goals.</p>
+                    
+                    <p>A robust green finance ecosystem is critical for African countries to transition toward sustainable economies, attract climate finance, and implement their Nationally Determined Contributions (NDCs) under the Paris Agreement.</p>
+                    
+                    <div class="alert alert-info mt-3">
+                        <i class="fas fa-info-circle me-2"></i>
+                        <strong>Note:</strong> This assessment focuses on both the supply of green finance (available capital) and the enabling environment that facilitates its effective deployment.
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mt-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0"><i class="fas fa-list-check me-2"></i>Key Indicators & Metrics</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>Financial Instruments</h6>
+                            <ul class="indicator-list">
+                                <li>Green bonds issuance and market depth</li>
+                                <li>Sustainability-linked loans and credit facilities</li>
+                                <li>Climate insurance products availability</li>
+                                <li>Green investment funds and vehicles</li>
+                                <li>Carbon pricing mechanisms and markets</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>Financial Institutions</h6>
+                            <ul class="indicator-list">
+                                <li>Banking sector green lending policies</li>
+                                <li>Development finance institution activities</li>
+                                <li>Central bank green monetary policies</li>
+                                <li>Insurance sector climate risk assessments</li>
+                                <li>Stock exchange sustainability requirements</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card mb-4">
+                <div class="card-header bg-warning text-dark">
+                    <h6 class="mb-0"><i class="fas fa-trophy me-2"></i>Top Performing Countries</h6>
+                </div>
+                <div class="card-body">
+                    <ol class="ps-3">
+                        <li class="mb-2">
+                            <strong>South Africa</strong> - 85%
+                            <div class="progress mt-1" style="height: 8px;">
+                                <div class="progress-bar bg-success" style="width: 85%"></div>
+                            </div>
+                        </li>
+                        <li class="mb-2">
+                            <strong>Kenya</strong> - 70%
+                            <div class="progress mt-1" style="height: 8px;">
+                                <div class="progress-bar bg-success" style="width: 70%"></div>
+                            </div>
+                        </li>
+                        <li class="mb-2">
+                            <strong>Nigeria</strong> - 60%
+                            <div class="progress mt-1" style="height: 8px;">
+                                <div class="progress-bar bg-warning" style="width: 60%"></div>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-body text-center">
+                    <h6>Related Resources</h6>
+                    <div class="d-grid gap-2">
+                        <a href="/calculations" class="btn btn-outline-primary btn-sm">
+                            <i class="fas fa-calculator me-1"></i> Methodology Details
+                        </a>
+                        <a href="/dashboard" class="btn btn-outline-info btn-sm">
+                            <i class="fas fa-chart-bar me-1"></i> View Full Dashboard
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

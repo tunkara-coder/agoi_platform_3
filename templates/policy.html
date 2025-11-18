@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-4">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="/">Home</a></li>
+            <li class="breadcrumb-item active">Policy & Governance</li>
+        </ol>
+    </nav>
+    
+    <div class="row">
+        <div class="col-md-8">
+            <h1>Policy & Governance Pillar</h1>
+            <p class="lead">Evaluating the quality and effectiveness of green policies, regulatory frameworks, and institutional capacity that support sustainable development.</p>
+        </div>
+        <div class="col-md-4 text-end">
+            <div class="card bg-light">
+                <div class="card-body text-center">
+                    <h6>Weight in Overall Score</h6>
+                    <div class="progress mb-2">
+                        <div class="progress-bar bg-success" style="width: 25%">25%</div>
+                    </div>
+                    <small>Quarter of the total AGOI score</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-4">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0"><i class="fas fa-gavel me-2"></i>About This Pillar</h5>
+                </div>
+                <div class="card-body">
+                    <p>The Policy & Governance pillar assesses the regulatory environment, institutional frameworks, and policy instruments that enable or constrain green growth opportunities across African nations.</p>
+                    
+                    <p>Strong policy frameworks and effective governance structures are essential for creating an enabling environment for green investments, ensuring environmental sustainability, and achieving climate commitments.</p>
+                    
+                    <div class="alert alert-info mt-3">
+                        <i class="fas fa-info-circle me-2"></i>
+                        <strong>Note:</strong> This assessment considers both the existence of policies and their effective implementation and enforcement.
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mt-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0"><i class="fas fa-list-check me-2"></i>Key Indicators & Metrics</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>Policy Frameworks</h6>
+                            <ul class="indicator-list">
+                                <li>National climate change policies and strategies</li>
+                                <li>Renewable energy targets and roadmaps</li>
+                                <li>Environmental protection regulations</li>
+                                <li>Green growth and sustainable development plans</li>
+                                <li>Climate resilience and adaptation policies</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>Governance Structures</h6>
+                            <ul class="indicator-list">
+                                <li>Institutional coordination mechanisms</li>
+                                <li>Regulatory enforcement capacity</li>
+                                <li>Stakeholder engagement processes</li>
+                                <li>Transparency and accountability measures</li>
+                                <li>Policy coherence across government levels</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card mb-4">
+                <div class="card-header bg-warning text-dark">
+                    <h6 class="mb-0"><i class="fas fa-trophy me-2"></i>Top Performing Countries</h6>
+                </div>
+                <div class="card-body">
+                    <ol class="ps-3">
+                        <li class="mb-2">
+                            <strong>South Africa</strong> - 90%
+                            <div class="progress mt-1" style="height: 8px;">
+                                <div class="progress-bar bg-success" style="width: 90%"></div>
+                            </div>
+                        </li>
+                        <li class="mb-2">
+                            <strong>Kenya</strong> - 85%
+                            <div class="progress mt-1" style="height: 8px;">
+                                <div class="progress-bar bg-success" style="width: 85%"></div>
+                            </div>
+                        </li>
+                        <li class="mb-2">
+                            <strong>Nigeria</strong> - 75%
+                            <div class="progress mt-1" style="height: 8px;">
+                                <div class="progress-bar bg-warning" style="width: 75%"></div>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-body text-center">
+                    <h6>Related Resources</h6>
+                    <div class="d-grid gap-2">
+                        <a href="/calculations" class="btn btn-outline-primary btn-sm">
+                            <i class="fas fa-calculator me-1"></i> Methodology Details
+                        </a>
+                        <a href="/dashboard" class="btn btn-outline-info btn-sm">
+                            <i class="fas fa-chart-bar me-1"></i> View Full Dashboard
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

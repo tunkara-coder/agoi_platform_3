@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-4">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="/">Home</a></li>
+            <li class="breadcrumb-item active">Sectoral Potential</li>
+        </ol>
+    </nav>
+    
+    <div class="row">
+        <div class="col-md-8">
+            <h1>Sectoral Potential Pillar</h1>
+            <p class="lead">Assessing the availability and quality of natural resources, infrastructure, and economic conditions that enable green growth across key sectors.</p>
+        </div>
+        <div class="col-md-4 text-end">
+            <div class="card bg-light">
+                <div class="card-body text-center">
+                    <h6>Weight in Overall Score</h6>
+                    <div class="progress mb-2">
+                        <div class="progress-bar bg-success" style="width: 30%">30%</div>
+                    </div>
+                    <small>Largest component of AGOI score</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-4">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0"><i class="fas fa-industry me-2"></i>About This Pillar</h5>
+                </div>
+                <div class="card-body">
+                    <p>The Sectoral Potential pillar evaluates the natural resource endowment, infrastructure development, and economic opportunities across key green growth sectors in African countries.</p>
+                    
+                    <p>This assessment identifies countries with significant potential for renewable energy development, sustainable agriculture, green infrastructure, and circular economy opportunities.</p>
+                    
+                    <div class="alert alert-info mt-3">
+                        <i class="fas fa-info-circle me-2"></i>
+                        <strong>Note:</strong> High sectoral potential indicates strong natural advantages that can be leveraged for sustainable economic development.
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mt-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0"><i class="fas fa-list-check me-2"></i>Key Sectors & Indicators</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>Renewable Energy</h6>
+                            <ul class="indicator-list">
+                                <li>Solar irradiation levels and potential</li>
+                                <li>Wind power capacity and consistency</li>
+                                <li>Hydropower resources and development</li>
+                                <li>Geothermal energy potential</li>
+                                <li>Biomass and waste-to-energy opportunities</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>Sustainable Agriculture</h6>
+                            <ul class="indicator-list">
+                                <li>Arable land and soil quality</li>
+                                <li>Water resources for irrigation</li>
+                                <li>Organic farming potential</li>
+                                <li>Agroforestry opportunities</li>
+                                <li>Climate-resilient crop varieties</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card mb-4">
+                <div class="card-header bg-warning text-dark">
+                    <h6 class="mb-0"><i class="fas fa-trophy me-2"></i>Top Performing Countries</h6>
+                </div>
+                <div class="card-body">
+                    <ol class="ps-3">
+                        <li class="mb-2">
+                            <strong>South Africa</strong> - 80%
+                            <div class="progress mt-1" style="height: 8px;">
+                                <div class="progress-bar bg-success" style="width: 80%"></div>
+                            </div>
+                        </li>
+                        <li class="mb-2">
+                            <strong>Kenya</strong> - 75%
+                            <div class="progress mt-1" style="height: 8px;">
+                                <div class="progress-bar bg-success" style="width: 75%"></div>
+                            </div>
+                        </li>
+                        <li class="mb-2">
+                            <strong>Ethiopia</strong> - 70%
+                            <div class="progress mt-1" style="height: 8px;">
+                                <div class="progress-bar bg-warning" style="width: 70%"></div>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-body text-center">
+                    <h6>Related Resources</h6>
+                    <div class="d-grid gap-2">
+                        <a href="/calculations" class="btn btn-outline-primary btn-sm">
+                            <i class="fas fa-calculator me-1"></i> Methodology Details
+                        </a>
+                        <a href="/dashboard" class="btn btn-outline-info btn-sm">
+                            <i class="fas fa-chart-bar me-1"></i> View Full Dashboard
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
